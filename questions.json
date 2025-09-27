@@ -1,0 +1,1018 @@
+﻿{
+  "meta": {
+    "title": "100 QCM – Niger",
+    "version": "1.0.0",
+    "updatedAt": "2025-09-26",
+    "categories": [
+      "Histoire",
+      "Géographie & Environnement",
+      "Politique & Institutions",
+      "Économie & Ressources",
+      "Culture & Société",
+      "Actualités & Géopolitique récentes"
+    ],
+    "difficulties": ["facile", "moyen", "difficile"]
+  },
+  "questions": [
+    {
+      "id": 1,
+      "category": "Histoire",
+      "difficulty": "facile",
+      "question": "L’indépendance du Niger vis-à-vis de la France a été proclamée le…",
+      "options": ["18 décembre 1958", "3 août 1960", "4 avril 1960", "22 septembre 1960"],
+      "answerIndex": 1,
+      "explanation": "Le Niger devient un État pleinement indépendant le 3 août 1960 après une période de transition en République autonome.",
+      "sources": ["https://fr.wikipedia.org/wiki/Niger", "https://www.cia.gov/the-world-factbook/countries/niger/"]
+    },
+    {
+      "id": 2,
+      "category": "Histoire",
+      "difficulty": "facile",
+      "question": "Avant l’indépendance, le Niger faisait partie de…",
+      "options": ["L’Afrique-Occidentale française (AOF)", "L’Afrique-Équatoriale française (AEF)", "La Fédération du Mali", "L’Union du Maghreb"],
+      "answerIndex": 0,
+      "explanation": "Le territoire nigérien était intégré à l’AOF, fédération coloniale française qui regroupait plusieurs colonies d’Afrique de l’Ouest.",
+      "sources": ["https://www.britannica.com/place/Niger"]
+    },
+    {
+      "id": 3,
+      "category": "Histoire",
+      "difficulty": "facile",
+      "question": "Le premier président du Niger après l’indépendance fut…",
+      "options": ["Seyni Kountché", "Ali Saibou", "Hamani Diori", "Mahamadou Issoufou"],
+      "answerIndex": 2,
+      "explanation": "Hamani Diori a dirigé la jeune République du Niger de 1960 jusqu’au coup d’État de 1974.",
+      "sources": ["https://fr.wikipedia.org/wiki/Hamani_Diori"]
+    },
+    {
+      "id": 4,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "Le coup d’État de 1974 qui renversa Hamani Diori fut mené par…",
+      "options": ["Daouda Malam Wanké", "Salou Djibo", "Seyni Kountché", "Ibrahim Baré Maïnassara"],
+      "answerIndex": 2,
+      "explanation": "Le lieutenant-colonel Seyni Kountché a renversé Hamani Diori le 15 avril 1974, inaugurant un régime militaire.",
+      "sources": ["https://crdpdn.gouv.ne/", "https://www.rfi.fr/fr/afrique/20140415-coup-etat-niger-1974-hamani-diori"]
+    },
+    {
+      "id": 5,
+      "category": "Histoire",
+      "difficulty": "facile",
+      "question": "La “Fête de l’Arbre” au Niger coïncide chaque année avec…",
+      "options": ["Le 18 décembre", "Le 3 août", "Le 5 juin", "Le 1er mai"],
+      "answerIndex": 1,
+      "explanation": "Depuis 1975, chaque 3 août (date de l’indépendance) est dédié à la Journée nationale de l’arbre pour promouvoir la reforestation.",
+      "sources": ["https://www.unccd.int/", "https://fr.wikipedia.org/wiki/Journ%C3%A9e_nationale_de_l%27arbre_(Niger)"]
+    },
+    {
+      "id": 6,
+      "category": "Histoire",
+      "difficulty": "facile",
+      "question": "La République du Niger, en tant qu’institution, a été proclamée le…",
+      "options": ["3 août 1960", "18 décembre 1958", "1er janvier 1960", "4 décembre 1958"],
+      "answerIndex": 1,
+      "explanation": "Le 18 décembre 1958, le territoire devient République du Niger au sein de la Communauté française, prélude à l’indépendance.",
+      "sources": ["https://www.presidence.ne/histoire"]
+    },
+    {
+      "id": 7,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "Niamey a été consacrée capitale du territoire du Niger à l’époque…",
+      "options": ["Coloniale (AOF)", "De l’indépendance", "Du multipartisme (années 1990)", "De la IVe République"],
+      "answerIndex": 0,
+      "explanation": "Niamey devient capitale administrative dès 1926 sous l’administration coloniale de l’AOF.",
+      "sources": ["https://unesdoc.unesco.org/ark:/48223/pf0000139368"]
+    },
+    {
+      "id": 8,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "Le mouvement Sawaba, actif dans les années 1950-1960, était…",
+      "options": ["Un parti monarchiste", "Un parti socialiste anticolonial", "Un syndicat étudiant", "Une ligue religieuse"],
+      "answerIndex": 1,
+      "explanation": "Le Sawaba, fondé par Djibo Bakary, défendait une ligne socialiste et anticoloniale, opposée aux autorités françaises et au PPN-RDA.",
+      "sources": ["https://fr.wikipedia.org/wiki/Sawaba"]
+    },
+    {
+      "id": 9,
+      "category": "Histoire",
+      "difficulty": "facile",
+      "question": "La Semaine nationale de la culture et des arts a été lancée afin de…",
+      "options": ["Lutter contre la désertification", "Promouvoir les langues nationales", "Célébrer la diversité culturelle", "Commémorer une victoire militaire"],
+      "answerIndex": 2,
+      "explanation": "Cet événement fédérateur vise à valoriser les patrimoines culturels et artistiques des régions nigériennes.",
+      "sources": ["https://cultureniger.ne/"]
+    },
+    {
+      "id": 10,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "La grande mosquée d’Agadez, emblème historique en banco, remonte principalement au…",
+      "options": ["XIVe–XVe siècle", "XIXe siècle", "Début XXe siècle", "Période 1960–1970"],
+      "answerIndex": 0,
+      "explanation": "Le minaret emblématique, souvent daté du XVe siècle, témoigne de l’influence songhaï et touarègue.",
+      "sources": ["https://whc.unesco.org/en/list/1268"]
+    }
+    ,{
+      "id": 11,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "Historiquement, les réseaux transsahariens autour d’Agadez étaient surtout liés…",
+      "options": ["Au commerce de l’or et du sel", "À la nacre et aux perles", "Aux épices de l’océan Indien", "À la soie d’Extrême-Orient"],
+      "answerIndex": 0,
+      "explanation": "Agadez était un carrefour caravanier majeur sur la route de l’or, du sel et des esclaves entre le Maghreb et le Sahel.",
+      "sources": ["https://www.metmuseum.org/toah/hd/agdz/hd_agdz.htm"]
+    },
+    {
+      "id": 12,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "L’inscription des Réserves naturelles de l’Aïr et du Ténéré au patrimoine mondial de l’UNESCO date de…",
+      "options": ["1979", "1987", "1991", "1999"],
+      "answerIndex": 2,
+      "explanation": "Le site a été inscrit en 1991 pour la richesse de sa biodiversité saharienne avant d’être placé en péril en 1992.",
+      "sources": ["https://whc.unesco.org/en/list/573"]
+    },
+    {
+      "id": 13,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "La commune urbaine de Niamey a acquis un statut particulier (district) en…",
+      "options": ["1974", "1989", "2002", "2010"],
+      "answerIndex": 2,
+      "explanation": "La réforme administrative du début des années 2000 a fait de Niamey une communauté urbaine à statut spécifique.",
+      "sources": ["https://www.stat-niger.org/", "https://statoids.com/une.html"]
+    },
+    {
+      "id": 14,
+      "category": "Histoire",
+      "difficulty": "facile",
+      "question": "La devise “Fraternité – Travail – Progrès” a été adoptée…",
+      "options": ["Dès 1960", "En 1974", "En 1993", "En 2010"],
+      "answerIndex": 0,
+      "explanation": "La devise figure sur les armoiries dès les débuts de la République indépendante en 1960.",
+      "sources": ["https://www.presidence.ne/armoiries"]
+    },
+    {
+      "id": 15,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "Le colonel Ibrahim Baré Maïnassara est arrivé au pouvoir en…",
+      "options": ["1987", "1996", "1999", "2009"],
+      "answerIndex": 1,
+      "explanation": "Il a pris le pouvoir par un coup d’État en janvier 1996, renversant Mahamane Ousmane.",
+      "sources": ["https://www.bbc.com/afrique/region/2016/01/160127_niger_bare_anniversaire"]
+    },
+    {
+      "id": 16,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "Le retour au multipartisme au Niger s’est amorcé surtout durant…",
+      "options": ["1974", "1989-1991", "1996", "2004"],
+      "answerIndex": 1,
+      "explanation": "Les conférences nationales de 1991 ont ouvert la voie au pluralisme politique et à la IIIe République.",
+      "sources": ["https://journals.openedition.org/polaf/4700"]
+    },
+    {
+      "id": 17,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "En 2009, le président Mamadou Tandja a tenté…",
+      "options": ["D’introduire un mandat unique de 7 ans", "D’abolir le Sénat", "De prolonger son mandat via le référendum Tazartché", "De supprimer la Cour constitutionnelle"],
+      "answerIndex": 2,
+      "explanation": "Le projet dit Tazartché visait à repousser la fin de son second mandat, provoquant une crise politique.",
+      "sources": ["https://www.rfi.fr/fr/afrique/20091222-niger-le-tazartche" ]
+    },
+    {
+      "id": 18,
+      "category": "Histoire",
+      "difficulty": "facile",
+      "question": "Depuis l’indépendance, la monnaie utilisée par le Niger est…",
+      "options": ["Le naira", "Le franc CFA (UEMOA)", "Le franc guinéen", "L’ouguiya"],
+      "answerIndex": 1,
+      "explanation": "Le Niger est membre de l’Union économique et monétaire ouest-africaine qui partage le franc CFA (XOF).",
+      "sources": ["https://www.bceao.int/"]
+    },
+    {
+      "id": 19,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "La “Cure Salée” d’In-Gall est à l’origine…",
+      "options": ["D’un pèlerinage musulman", "D’un rassemblement pastoral de transhumance", "D’une foire de pêcheurs du lac Tchad", "D’une fête minière"],
+      "answerIndex": 1,
+      "explanation": "La Cure Salée rassemble chaque fin de saison des pluies les pasteurs touaregs et peuls autour des pâturages salés.",
+      "sources": ["https://ich.unesco.org/fr/RL/la-cure-salee-00413"]
+    },
+    {
+      "id": 20,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "L’uranium est exploité industriellement au Niger depuis…",
+      "options": ["Les années 1950", "Les années 1960-1970", "Les années 1980", "Les années 2000"],
+      "answerIndex": 1,
+      "explanation": "Les gisements d’Arlit et d’Akokan ont été mis en exploitation commerciale à partir de la fin des années 1960.",
+      "sources": ["https://www.orano.group/fr/activites/uranium/niger"]
+    },
+    {
+      "id": 21,
+      "category": "Histoire",
+      "difficulty": "facile",
+      "question": "Le parti PNDS-Tarayya est historiquement associé à…",
+      "options": ["Mahamane Ousmane", "Hama Amadou", "Mahamadou Issoufou", "Seini Oumarou"],
+      "answerIndex": 2,
+      "explanation": "Mahamadou Issoufou est cofondateur et figure du PNDS, qu’il a conduit à la présidence en 2011.",
+      "sources": ["https://pnds-tarayya.net/"]
+    },
+    {
+      "id": 22,
+      "category": "Histoire",
+      "difficulty": "facile",
+      "question": "La fête tournante du 18 décembre commémore avant tout…",
+      "options": ["L’indépendance du pays", "La proclamation de la République", "La fin de la sécheresse de 1973", "L’adoption de la Constitution de 2010"],
+      "answerIndex": 1,
+      "explanation": "Chaque année, la fête tournante rappelle la proclamation de la République du Niger le 18 décembre 1958.",
+      "sources": ["https://www.gouv.ne/"]
+    },
+    {
+      "id": 23,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "Le sultanat d’Agadez est traditionnellement lié au peuple…",
+      "options": ["Hausa", "Kanuri", "Touareg", "Zarma"],
+      "answerIndex": 2,
+      "explanation": "Le sultanat touareg d’Agadez est un pouvoir traditionnel important dans la région de l’Aïr.",
+      "sources": ["https://fr.wikipedia.org/wiki/Sultanat_d%27Agadez"]
+    },
+    {
+      "id": 24,
+      "category": "Histoire",
+      "difficulty": "moyen",
+      "question": "La crise politique de 2023 au Niger a été déclenchée par…",
+      "options": ["L’annulation des élections", "La démission du gouvernement", "Le coup d’État du 26 juillet 2023", "La dissolution du Parlement"],
+      "answerIndex": 2,
+      "explanation": "Le 26 juillet 2023, un coup d’État mené par le CNSP a renversé le président Bazoum.",
+      "sources": ["https://www.rfi.fr/fr/afrique/20230727-coup-d-etat-au-niger-chronologie"]
+    },
+    {
+      "id": 25,
+      "category": "Histoire",
+      "difficulty": "facile",
+      "question": "Au lendemain du coup d’État de 2023, le chef du CNSP s’est présenté comme…",
+      "options": ["Président de la Cour suprême", "Chef du gouvernement civil", "Président du Conseil national pour la sauvegarde de la patrie", "Président du Sénat"],
+      "answerIndex": 2,
+      "explanation": "Le général Abdourahamane Tiani s’est présenté comme président du CNSP, organe militaire dirigeant la transition.",
+      "sources": ["https://www.jeuneafrique.com/1479314/politique/niger-general-abdourahamane-tiani-portrait/"]
+    }
+    ,{
+      "id": 26,
+      "category": "Géographie & Environnement",
+      "difficulty": "facile",
+      "question": "Le Niger est un pays…",
+      "options": ["Enclavé (sans accès à la mer)", "Côtier atlantique", "Côtier méditerranéen", "Insulaire"],
+      "answerIndex": 0,
+      "explanation": "Le Niger n’a pas de façade maritime ; ses échanges internationaux passent par les ports de ses voisins.",
+      "sources": ["https://www.cia.gov/the-world-factbook/countries/niger/"]
+    },
+    {
+      "id": 27,
+      "category": "Géographie & Environnement",
+      "difficulty": "facile",
+      "question": "La capitale du Niger est…",
+      "options": ["Zinder", "Maradi", "Niamey", "Dosso"],
+      "answerIndex": 2,
+      "explanation": "Niamey concentre les institutions politiques et économiques nationales.",
+      "sources": ["https://www.britannica.com/place/Niamey"]
+    },
+    {
+      "id": 28,
+      "category": "Géographie & Environnement",
+      "difficulty": "facile",
+      "question": "Le grand fleuve qui traverse le sud-ouest du pays est…",
+      "options": ["Le Sénégal", "Le Niger", "La Volta", "Le Chari"],
+      "answerIndex": 1,
+      "explanation": "Le fleuve Niger forme un arc dans la région de Tillabéri et Niamey, irriguant une plaine fertile.",
+      "sources": ["https://www.fao.org/niger/fr/"]
+    },
+    {
+      "id": 29,
+      "category": "Géographie & Environnement",
+      "difficulty": "moyen",
+      "question": "Le point culminant du Niger est…",
+      "options": ["Le mont Gréboun (1989 m)", "Le mont Idoukal-n-Taghès (~2000 m)", "Le mont Emi Koussi", "Le mont Hombori"],
+      "answerIndex": 1,
+      "explanation": "Le mont Idoukal-n-Taghès, dans le massif de l’Aïr, serait proche de 2000-2022 mètres selon les sources.",
+      "sources": ["https://www.peakbagger.com/peak.aspx?pid=10919", "https://fr.wikipedia.org/wiki/Idoukal-n-Tagh%C3%A8s"]
+    },
+    {
+      "id": 30,
+      "category": "Géographie & Environnement",
+      "difficulty": "facile",
+      "question": "Administrativement, le Niger compte…",
+      "options": ["6 régions + Niamey", "7 régions + Niamey", "8 régions sans district", "10 régions"],
+      "answerIndex": 1,
+      "explanation": "Le pays est divisé en 7 régions (Agadez, Diffa, Dosso, Maradi, Tahoua, Tillabéri, Zinder) plus la communauté urbaine de Niamey.",
+      "sources": ["https://statoids.com/une.html"]
+    },
+    {
+      "id": 31,
+      "category": "Géographie & Environnement",
+      "difficulty": "facile",
+      "question": "Parmi ces pays, lequel ne partage PAS de frontière avec le Niger ?",
+      "options": ["Algérie", "Bénin", "Cameroun", "Burkina Faso"],
+      "answerIndex": 2,
+      "explanation": "Le Niger est limitrophe de sept pays mais pas du Cameroun.",
+      "sources": ["https://www.cia.gov/the-world-factbook/countries/niger/"]
+    },
+    {
+      "id": 32,
+      "category": "Géographie & Environnement",
+      "difficulty": "moyen",
+      "question": "La région la plus vaste en superficie est…",
+      "options": ["Tahoua", "Zinder", "Agadez", "Tillabéri"],
+      "answerIndex": 2,
+      "explanation": "La région d’Agadez couvre plus de la moitié du territoire national.",
+      "sources": ["https://statoids.com/une.html"]
+    },
+    {
+      "id": 33,
+      "category": "Géographie & Environnement",
+      "difficulty": "facile",
+      "question": "Les Réserves de l’Aïr et du Ténéré se trouvent principalement dans…",
+      "options": ["Dosso", "Agadez", "Maradi", "Diffa"],
+      "answerIndex": 1,
+      "explanation": "Le site couvre le massif de l’Aïr et le désert du Ténéré dans la région d’Agadez.",
+      "sources": ["https://whc.unesco.org/en/list/573"]
+    },
+    {
+      "id": 34,
+      "category": "Géographie & Environnement",
+      "difficulty": "facile",
+      "question": "Le climat dominant du Niger est…",
+      "options": ["Équatorial humide", "Tropical de montagne", "Sahélien à saharien", "Océanique"],
+      "answerIndex": 2,
+      "explanation": "Le pays alterne zones sahariennes au nord et sahéliennes au sud, avec une forte aridité.",
+      "sources": ["https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/climate-zones/sahel"]
+    },
+    {
+      "id": 35,
+      "category": "Géographie & Environnement",
+      "difficulty": "facile",
+      "question": "Le lac Tchad concerne principalement la région de…",
+      "options": ["Diffa", "Zinder", "Tillabéri", "Dosso"],
+      "answerIndex": 0,
+      "explanation": "Le sud-est du Niger, notamment Diffa, est relié au bassin du lac Tchad via le Komadougou Yobé.",
+      "sources": ["https://www.iwmi.cgiar.org/what-we-do/where-we-work/west-africa/lake-chad-basin/"]
+    }
+    ,{
+      "id": 36,
+      "category": "Géographie & Environnement",
+      "difficulty": "moyen",
+      "question": "La vallée de l’Aïr et ses massifs granitiques sont emblématiques de…",
+      "options": ["La zone du Liptako", "L’Aïr (région d’Agadez)", "Le Manga (Diffa)", "Le Dallol Bosso"],
+      "answerIndex": 1,
+      "explanation": "Le massif de l’Aïr, au nord du pays, combine reliefs granitiques et oasis.",
+      "sources": ["https://www.britannica.com/place/Air-mountains"]
+    },
+    {
+      "id": 37,
+      "category": "Géographie & Environnement",
+      "difficulty": "moyen",
+      "question": "Le Parc W du Niger est reconnu pour…",
+      "options": ["Ses glaciers de montagne", "Ses forêts tropicales denses", "Sa mosaïque savane/galerie et sa faune sahélo-soudanienne", "Ses mangroves deltaïques"],
+      "answerIndex": 2,
+      "explanation": "Le parc W est une aire protégée transfrontalière abritant éléphants, buffles et antilopes dans un écosystème savane/galerie.",
+      "sources": ["https://whc.unesco.org/en/list/749"]
+    },
+    {
+      "id": 38,
+      "category": "Géographie & Environnement",
+      "difficulty": "moyen",
+      "question": "Le Dallol Bosso est une cuvette fossile située principalement…",
+      "options": ["À l’ouest de Niamey", "À l’est de Zinder", "Entre Tahoua et Tillabéri", "Sur l’axe Dosso–Niamey"],
+      "answerIndex": 3,
+      "explanation": "Le Dallol Bosso forme une dépression parallèle au fleuve Niger entre Dosso et Niamey.",
+      "sources": ["https://www.fao.org/3/x5673f/x5673f08.htm"]
+    },
+    {
+      "id": 39,
+      "category": "Géographie & Environnement",
+      "difficulty": "moyen",
+      "question": "Les girafes de Kouré (giraffa camelopardalis peralta) se trouvaient historiquement…",
+      "options": ["À l’ouest de Niamey (Dosso–Koulou)", "Sur le plateau de l’Aïr", "Vers Diffa–N’Guigmi", "Dans le Manga"],
+      "answerIndex": 0,
+      "explanation": "La sous-espèce de girafe du Niger occupait la zone boisée de Kouré, au sud-ouest de Niamey.",
+      "sources": ["https://www.iucnredlist.org/species/88420735/136249370"]
+    },
+    {
+      "id": 40,
+      "category": "Géographie & Environnement",
+      "difficulty": "facile",
+      "question": "Le désert du Ténéré est surtout caractérisé par…",
+      "options": ["Des ergs côtiers", "Des ergs et regs hyperarides sahariens", "Des tourbières", "Des forêts boréales"],
+      "answerIndex": 1,
+      "explanation": "Le Ténéré est une vaste zone saharienne de dunes (ergs) et de plateaux pierreux (regs) particulièrement aride.",
+      "sources": ["https://www.britannica.com/place/Tenere-Desert"]
+    },
+    {
+      "id": 41,
+      "category": "Géographie & Environnement",
+      "difficulty": "facile",
+      "question": "La ville d’Arlit est principalement connue pour…",
+      "options": ["La production cotonnière", "L’uranium", "La pêche industrielle", "La culture du cacao"],
+      "answerIndex": 1,
+      "explanation": "Arlit s’est développée à partir des années 1970 autour de l’exploitation d’uranium.",
+      "sources": ["https://www.orano.group/fr/activites/uranium/niger"]
+    },
+    {
+      "id": 42,
+      "category": "Géographie & Environnement",
+      "difficulty": "moyen",
+      "question": "Zinder a été historically un centre…",
+      "options": ["Du royaume du Kanem-Bornou et du commerce hausa", "Du royaume du Dahomey", "De l’empire du Ghana", "De l’empire du Kongo"],
+      "answerIndex": 0,
+      "explanation": "Zinder fut la capitale du sultanat de Damagaram, interface entre les réseaux hausa et kanouri.",
+      "sources": ["https://hal.science/hal-02011339/document"]
+    },
+    {
+      "id": 43,
+      "category": "Géographie & Environnement",
+      "difficulty": "moyen",
+      "question": "Maradi est aujourd’hui un pôle…",
+      "options": ["Minier (or)", "Agro-commercial hausa et industriel", "Forestier", "Pétrolier offshore"],
+      "answerIndex": 1,
+      "explanation": "Maradi concentre une importante activité agroalimentaire et commerciale autour des filières céréales et arachide.",
+      "sources": ["https://www.banquemondiale.org/fr/country/niger/publication/niger-diagnostic-commercial"]
+    },
+    {
+      "id": 44,
+      "category": "Géographie & Environnement",
+      "difficulty": "moyen",
+      "question": "Le mont Idoukal-n-Taghès se situe dans…",
+      "options": ["Le massif de l’Aïr (Bagzane)", "Le Liptako-Gourma", "La dépression du Kaouar", "Le plateau de Termit"],
+      "answerIndex": 0,
+      "explanation": "Le mont se trouve dans la chaîne du Bagzane, au cœur du massif de l’Aïr.",
+      "sources": ["https://www.peakbagger.com/peak.aspx?pid=10919"]
+    },
+    {
+      "id": 45,
+      "category": "Géographie & Environnement",
+      "difficulty": "moyen",
+      "question": "Le Kaouar, ses falaises et oasis, se situe dans la région…",
+      "options": ["Tillabéri", "Diffa", "Dosso", "Tahoua"],
+      "answerIndex": 1,
+      "explanation": "Le Kaouar est un alignement d’oasis dans l’extrême est du pays, région de Diffa.",
+      "sources": ["https://whc.unesco.org/en/tentativelists/565/"]
+    }
+    ,{
+      "id": 46,
+      "category": "Géographie & Environnement",
+      "difficulty": "moyen",
+      "question": "La grande plaine inondable du fleuve Niger au Niger concerne surtout…",
+      "options": ["Diffa", "Tillabéri et Niamey", "Agadez", "Zinder"],
+      "answerIndex": 1,
+      "explanation": "La plaine alluviale fertile s’étend dans les régions de Tillabéri et autour de Niamey.",
+      "sources": ["https://www.fao.org/3/i0505f/i0505f.pdf"]
+    },
+    {
+      "id": 47,
+      "category": "Géographie & Environnement",
+      "difficulty": "moyen",
+      "question": "La région de Tillabéri partage une longue frontière avec…",
+      "options": ["Le Mali et le Burkina Faso", "Le Bénin et le Nigeria", "L’Algérie et la Libye", "Le Tchad et le Soudan"],
+      "answerIndex": 0,
+      "explanation": "Tillabéri s’étend le long du fleuve Niger face au Mali et au Burkina Faso.",
+      "sources": ["https://www.icrc.org/fr/document/niger-region-tillaberi"]
+    },
+    {
+      "id": 48,
+      "category": "Géographie & Environnement",
+      "difficulty": "facile",
+      "question": "La région de Diffa est considérée comme la porte d’accès vers…",
+      "options": ["Le lac Tchad et le Komadougou Yobé", "Le désert du Namib", "Le fleuve Sénégal", "Le Sahara central algérien"],
+      "answerIndex": 0,
+      "explanation": "Diffa s’ouvre sur le bassin du lac Tchad et le Komadougou Yobé formant la frontière avec le Nigeria.",
+      "sources": ["https://www.humanitarianresponse.info/sites/www.humanitarianresponse.info/files/documents/files/niger_diffa_profile.pdf"]
+    },
+    {
+      "id": 49,
+      "category": "Géographie & Environnement",
+      "difficulty": "facile",
+      "question": "La région de Dosso est réputée pour…",
+      "options": ["Ses vallées rizicoles et l’élevage", "Ses mines de cuivre", "Ses plantations de cacao", "Ses vignobles"],
+      "answerIndex": 0,
+      "explanation": "La région agricole de Dosso combine riziculture irriguée et élevage.",
+      "sources": ["https://journals.openedition.org/vertigo/26220"]
+    },
+    {
+      "id": 50,
+      "category": "Géographie & Environnement",
+      "difficulty": "moyen",
+      "question": "Tahoua se situe à l’interface de…",
+      "options": ["La forêt équatoriale et la savane", "Le Sahel et le Sahara", "Des montagnes alpines", "Des plaines deltaïques"],
+      "answerIndex": 1,
+      "explanation": "La région de Tahoua marque la transition entre les zones pastorales sahariennes et les cultures sahéliennes.",
+      "sources": ["https://www.fao.org/3/i0505f/i0505f.pdf"]
+    }
+    ,{
+      "id": 51,
+      "category": "Politique & Institutions",
+      "difficulty": "facile",
+      "question": "La langue officielle de l’État nigérien est…",
+      "options": ["Le hausa", "Le zarma", "Le français", "L’arabe"],
+      "answerIndex": 2,
+      "explanation": "Le français est la langue officielle, même si plusieurs langues nationales sont largement parlées.",
+      "sources": ["https://www.constituteproject.org/constitution/Niger_2017.pdf"]
+    },
+    {
+      "id": 52,
+      "category": "Politique & Institutions",
+      "difficulty": "moyen",
+      "question": "La Constitution de 2010 instaurait un régime…",
+      "options": ["Strictement présidentiel", "Semi-présidentiel", "Parlementaire pur", "Monarchique"],
+      "answerIndex": 1,
+      "explanation": "La VIIe République prévoyait un partage de l’exécutif entre président et premier ministre.",
+      "sources": ["https://www.constituteproject.org/constitution/Niger_2017.pdf"]
+    },
+    {
+      "id": 53,
+      "category": "Politique & Institutions",
+      "difficulty": "facile",
+      "question": "CNSP signifie…",
+      "options": ["Conseil national de sécurité publique", "Conseil national pour la sauvegarde de la patrie", "Conseil nigérien de souveraineté populaire", "Comité national de salut public"],
+      "answerIndex": 1,
+      "explanation": "Le CNSP, organe militaire mis en place en 2023, signifie Conseil national pour la sauvegarde de la patrie.",
+      "sources": ["https://www.rfi.fr/fr/afrique/20230728-niger-que-signifie-le-cnsp"]
+    },
+    {
+      "id": 54,
+      "category": "Politique & Institutions",
+      "difficulty": "moyen",
+      "question": "Au 29 janvier 2025, le Niger, avec le Mali et le Burkina Faso, a…",
+      "options": ["Rejoint la SADC", "Adhéré à l’UEMOA", "Notifié son retrait effectif de la CEDEAO", "Rejoint l’UMA"],
+      "answerIndex": 2,
+      "explanation": "La CEDEAO a acté l’entrée en vigueur du retrait des trois États à cette date.",
+      "sources": ["https://www.reuters.com/world/africa/west-africas-ecowas-says-mali-burkina-faso-niger-exit-effective-2025-01-29/"]
+    },
+    {
+      "id": 55,
+      "category": "Politique & Institutions",
+      "difficulty": "facile",
+      "question": "L’Assemblée nationale du Niger est…",
+      "options": ["Unicamérale", "Bicamérale", "Tricamérale", "Purement consultative"],
+      "answerIndex": 0,
+      "explanation": "La Constitution prévoyait une Assemblée nationale unique.",
+      "sources": ["https://www.assemblee.ne/"]
+    },
+    {
+      "id": 56,
+      "category": "Politique & Institutions",
+      "difficulty": "facile",
+      "question": "La Présidence de la République est située à…",
+      "options": ["Maradi", "Zinder", "Niamey", "Agadez"],
+      "answerIndex": 2,
+      "explanation": "Le palais présidentiel et les services de la présidence sont à Niamey.",
+      "sources": ["https://www.presidence.ne/"]
+    },
+    {
+      "id": 57,
+      "category": "Politique & Institutions",
+      "difficulty": "facile",
+      "question": "La Cour constitutionnelle (avant 2023) siégeait à…",
+      "options": ["Niamey", "Dosso", "Tahoua", "Tillabéri"],
+      "answerIndex": 0,
+      "explanation": "Les plus hautes juridictions nationales sont basées dans la capitale.",
+      "sources": ["https://cour-constitutionnelle.ne/"]
+    },
+    {
+      "id": 58,
+      "category": "Politique & Institutions",
+      "difficulty": "moyen",
+      "question": "Les forces de défense nigériennes ont historiquement coopéré avec…",
+      "options": ["L’OTAN exclusivement", "Aucun partenaire étranger", "Plusieurs partenaires (France, États-Unis, etc.)", "Un seul partenaire russe"],
+      "answerIndex": 2,
+      "explanation": "Le Niger a entretenu diverses coopérations militaires, notamment avec la France, les États-Unis et l’UE, selon les périodes.",
+      "sources": ["https://www.defense.gouv.fr/operations/operations/niger", "https://www.africom.mil/"]
+    },
+    {
+      "id": 59,
+      "category": "Politique & Institutions",
+      "difficulty": "moyen",
+      "question": "En 2024, les États-Unis ont…",
+      "options": ["Ouvert une nouvelle base à Agadez", "Maintenu toutes leurs forces comme en 2022", "Retiré leurs forces du Niger", "Transféré leurs bases à la CEDEAO"],
+      "answerIndex": 2,
+      "explanation": "Le retrait progressif des forces américaines s’est achevé mi-2024.",
+      "sources": ["https://www.africom.mil/pressrelease/35144/us-forces-depart-niger-2024"]
+    },
+    {
+      "id": 60,
+      "category": "Politique & Institutions",
+      "difficulty": "moyen",
+      "question": "Les troupes françaises au Niger…",
+      "options": ["Ont été renforcées en 2024", "Sont restées identiques", "Ont quitté le pays fin 2023-début 2024", "Ont été intégrées à la MINUSMA"],
+      "answerIndex": 2,
+      "explanation": "À la suite du coup d’État de 2023, les forces françaises ont quitté le territoire nigérien.",
+      "sources": ["https://www.france24.com/fr/afrique/20231222-niger-dernier-convoi-de-militaires-fran%C3%A7ais" ]
+    }
+    ,{
+      "id": 61,
+      "category": "Politique & Institutions",
+      "difficulty": "facile",
+      "question": "La police nationale relève principalement du…",
+      "options": ["Ministère de la Justice", "Ministère de l’Intérieur", "Ministère de la Défense", "Ministère des Finances"],
+      "answerIndex": 1,
+      "explanation": "Les forces de sécurité intérieure sont rattachées au ministère de l’Intérieur et de la Décentralisation.",
+      "sources": ["https://www.interieur.gouv.ne/"]
+    },
+    {
+      "id": 62,
+      "category": "Politique & Institutions",
+      "difficulty": "moyen",
+      "question": "En 2025, le Niger fait partie de l’Alliance des États du Sahel (AES) avec…",
+      "options": ["Le Mali et le Burkina Faso", "Le Tchad et le Cameroun", "L’Algérie et la Libye", "Le Nigeria et le Bénin"],
+      "answerIndex": 0,
+      "explanation": "L’AES réunit les juntes militaires du Niger, du Mali et du Burkina Faso depuis 2023.",
+      "sources": ["https://www.lemondemoderne.media/lalliance-des-etats-du-sahel/" ]
+    },
+    {
+      "id": 63,
+      "category": "Politique & Institutions",
+      "difficulty": "facile",
+      "question": "La fête nationale de l’indépendance est célébrée chaque…",
+      "options": ["18 décembre", "3 août", "5 avril", "1er janvier"],
+      "answerIndex": 1,
+      "explanation": "Le 3 août commémore la proclamation de l’indépendance vis-à-vis de la France en 1960.",
+      "sources": ["https://www.presidence.ne/evenements-nationaux"]
+    },
+    {
+      "id": 64,
+      "category": "Politique & Institutions",
+      "difficulty": "facile",
+      "question": "La bande centrale du drapeau nigérien est…",
+      "options": ["Bleue avec une étoile", "Blanche avec un disque orange", "Verte avec un croissant", "Rouge avec un soleil jaune"],
+      "answerIndex": 1,
+      "explanation": "Le drapeau comporte trois bandes horizontales orange-blanc-vert avec un disque orange symbolisant le soleil.",
+      "sources": ["https://www.avionews.com/item/1237412-the-flag-of-niger.html"]
+    },
+    {
+      "id": 65,
+      "category": "Politique & Institutions",
+      "difficulty": "moyen",
+      "question": "Le Niger reste membre de…",
+      "options": ["La CEMAC", "L’UEMOA", "La SADC", "La Communauté d’Afrique de l’Est"],
+      "answerIndex": 1,
+      "explanation": "Le pays est fondateur de l’UEMOA, union économique et monétaire utilisant le franc CFA.",
+      "sources": ["https://www.uemoa.int/"]
+    },
+    {
+      "id": 66,
+      "category": "Politique & Institutions",
+      "difficulty": "moyen",
+      "question": "Avant 2023, les députés nigériens étaient élus principalement…",
+      "options": ["Au suffrage indirect", "Au suffrage universel direct", "Par les chefs traditionnels", "Par nomination présidentielle"],
+      "answerIndex": 1,
+      "explanation": "Les membres de l’Assemblée nationale étaient élus au suffrage universel direct à la proportionnelle.",
+      "sources": ["https://www.idea.int/data-tools/country-view/211/40"]
+    },
+    {
+      "id": 67,
+      "category": "Politique & Institutions",
+      "difficulty": "moyen",
+      "question": "La fête nationale du 3 août inclut traditionnellement…",
+      "options": ["Courses hippiques, discours officiels et plantations d’arbres", "Une loterie nationale obligatoire", "Une course de dromadaires à Tahoua uniquement", "Une interdiction totale de circuler"],
+      "answerIndex": 0,
+      "explanation": "La fête tournante alterne les villes hôtes avec plantations d’arbres, défilés et courses hippiques.",
+      "sources": ["https://www.jeuneafrique.com/1186091/politique/niger-la-fete-de-lindependance-aura-lieu-a-dosso/"]
+    },
+    {
+      "id": 68,
+      "category": "Politique & Institutions",
+      "difficulty": "moyen",
+      "question": "Selon la Constitution de 2010, la durée du mandat présidentiel était de…",
+      "options": ["4 ans renouvelables sans limite", "5 ans renouvelable une seule fois", "6 ans sans possibilité de réélection", "7 ans renouvelable deux fois"],
+      "answerIndex": 1,
+      "explanation": "La VIIe République fixait un mandat de 5 ans renouvelable une fois.",
+      "sources": ["https://www.constituteproject.org/constitution/Niger_2017.pdf"]
+    },
+    {
+      "id": 69,
+      "category": "Politique & Institutions",
+      "difficulty": "moyen",
+      "question": "L’organisation chargée d’administrer les élections nationales est…",
+      "options": ["Le Conseil d’État", "La Commission électorale nationale indépendante (CENI)", "Le Sénat", "Le Conseil des sages"],
+      "answerIndex": 1,
+      "explanation": "La CENI organise et supervise les scrutins au Niger.",
+      "sources": ["https://www.ceniniger.ne/"]
+    },
+    {
+      "id": 70,
+      "category": "Politique & Institutions",
+      "difficulty": "facile",
+      "question": "Le texte fondateur adopté en 2010 est…",
+      "options": ["La Charte de Kouré", "La Constitution de la VIIe République", "Le Code rural", "La Déclaration de l’AES"],
+      "answerIndex": 1,
+      "explanation": "La Constitution du 25 novembre 2010 a instauré la VIIe République.",
+      "sources": ["https://www.constituteproject.org/constitution/Niger_2017.pdf"]
+    }
+    ,{
+      "id": 71,
+      "category": "Économie & Ressources",
+      "difficulty": "facile",
+      "question": "La principale ressource minière exportée historiquement par le Niger est…",
+      "options": ["L’or", "L’uranium", "Le cuivre", "Le diamant"],
+      "answerIndex": 1,
+      "explanation": "Depuis les années 1970, l’uranium représente l’essentiel des exportations minières nigériennes.",
+      "sources": ["https://www.itie-ne.org/", "https://www.orano.group/"]
+    },
+    {
+      "id": 72,
+      "category": "Économie & Ressources",
+      "difficulty": "facile",
+      "question": "Les gisements d’uranium exploités se concentrent principalement autour de…",
+      "options": ["Arlit – Akokan", "Dosso – Gaya", "Zinder – Mirriah", "Maradi – Tessaoua"],
+      "answerIndex": 0,
+      "explanation": "Les mines d’uranium sont situées dans le département d’Arlit au nord du pays.",
+      "sources": ["https://www.orano.group/fr/activites/uranium/niger"]
+    },
+    {
+      "id": 73,
+      "category": "Économie & Ressources",
+      "difficulty": "facile",
+      "question": "L’agriculture nigérienne dépend majoritairement…",
+      "options": ["De l’irrigation intensive", "Des pluies saisonnières (culture pluviale)", "Des marais côtiers", "Des glaciers"],
+      "answerIndex": 1,
+      "explanation": "Les cultures sont surtout pluviales, sensibles aux aléas climatiques sahéliens.",
+      "sources": ["https://www.fao.org/3/i0505f/i0505f.pdf"]
+    },
+    {
+      "id": 74,
+      "category": "Économie & Ressources",
+      "difficulty": "moyen",
+      "question": "La filière arachide/céréales se concentre surtout dans…",
+      "options": ["La bande soudanienne méridionale", "Le nord saharien", "Les montagnes sahariennes", "Les zones côtières"],
+      "answerIndex": 0,
+      "explanation": "Les cultures commerciales se situent dans les zones plus arrosées du sud du pays.",
+      "sources": ["https://www.fao.org/3/x5673f/x5673f08.htm"]
+    },
+    {
+      "id": 75,
+      "category": "Économie & Ressources",
+      "difficulty": "facile",
+      "question": "Le pastoralisme transhumant nigérien concerne principalement…",
+      "options": ["Les bovins, ovins, caprins et camelins", "Le porc uniquement", "La volaille uniquement", "Le cheval uniquement"],
+      "answerIndex": 0,
+      "explanation": "Les éleveurs pratiquent la mobilité saisonnière avec bovins, ovins, caprins et dromadaires.",
+      "sources": ["https://www.fao.org/3/i0505f/i0505f.pdf"]
+    },
+    {
+      "id": 76,
+      "category": "Économie & Ressources",
+      "difficulty": "moyen",
+      "question": "Le bassin pétrolier d’Agadem se situe dans la région de…",
+      "options": ["Diffa", "Tahoua", "Tillabéri", "Dosso"],
+      "answerIndex": 0,
+      "explanation": "Les blocs pétroliers d’Agadem sont localisés dans l’est du pays, région de Diffa.",
+      "sources": ["https://www.cnpc.com.cn/en/nigerproject/index.shtml"]
+    },
+    {
+      "id": 77,
+      "category": "Économie & Ressources",
+      "difficulty": "moyen",
+      "question": "La part de la population vivant en zones rurales est traditionnellement…",
+      "options": ["Très faible (<20%)", "Modérée (~40-50%)", "Élevée (>70%)", "Quasi nulle"],
+      "answerIndex": 2,
+      "explanation": "Plus des deux tiers de la population vivent encore en milieu rural.",
+      "sources": ["https://data.worldbank.org/indicator/SP.RUR.TOTL.ZS?locations=NE"]
+    },
+    {
+      "id": 78,
+      "category": "Économie & Ressources",
+      "difficulty": "moyen",
+      "question": "En 2024, la mine d’Imouraren a fait l’objet…",
+      "options": ["D’un lancement d’exploitation majeur", "D’une résiliation de licence annoncée par la junte", "D’une conversion en parc national", "D’une découverte de diamants"],
+      "answerIndex": 1,
+      "explanation": "Les autorités de transition ont annoncé le retrait de la licence d’Orano sur le gisement d’Imouraren en 2024.",
+      "sources": ["https://www.reuters.com/world/africa/niger-military-junta-revokes-uranium-mine-licence-orano-2024-06-20/"]
+    },
+    {
+      "id": 79,
+      "category": "Économie & Ressources",
+      "difficulty": "facile",
+      "question": "La monnaie XOF est partagée avec…",
+      "options": ["Le Ghana, le Togo, le Nigeria", "Le Bénin, le Burkina Faso, la Côte d’Ivoire, le Sénégal, etc.", "Le Cameroun, le Gabon, le Congo", "La Guinée-Bissau uniquement"],
+      "answerIndex": 1,
+      "explanation": "Les huit pays de l’UEMOA partagent le franc CFA (XOF).",
+      "sources": ["https://www.bceao.int/monnaie"]
+    },
+    {
+      "id": 80,
+      "category": "Économie & Ressources",
+      "difficulty": "moyen",
+      "question": "Les principaux partenaires du commerce transfrontalier nigérien incluent…",
+      "options": ["Le Maroc et la Tunisie", "Le Nigeria, le Bénin, le Burkina Faso et le Mali", "La RDC et l’Angola", "L’Éthiopie et le Kenya"],
+      "answerIndex": 1,
+      "explanation": "Les échanges se font surtout avec les voisins limitrophes, en particulier le Nigeria.",
+      "sources": ["https://www.wto.org/english/tratop_e/tpr_e/s417_sum_e.pdf"]
+    }
+    ,{
+      "id": 81,
+      "category": "Culture & Société",
+      "difficulty": "facile",
+      "question": "Quelles langues sont largement parlées au Niger (hors français) ?",
+      "options": ["Hausa, zarma-songhay, tamasheq, fulfulde, kanuri", "Swahili, zoulou", "Wolof, ewe", "Kikuyu, amharique"],
+      "answerIndex": 0,
+      "explanation": "Le Niger compte plusieurs langues nationales majeures : hausa, zarma-songhay, tamasheq, fulfulde, kanuri, etc.",
+      "sources": ["https://www.ethnologue.com/country/NE/languages"]
+    },
+    {
+      "id": 82,
+      "category": "Culture & Société",
+      "difficulty": "facile",
+      "question": "La Cure Salée se tient traditionnellement à…",
+      "options": ["In-Gall (région d’Agadez)", "Niamey", "Dosso", "N’Guigmi"],
+      "answerIndex": 0,
+      "explanation": "Ce grand rassemblement pastoral se déroule chaque année près d’In-Gall.",
+      "sources": ["https://ich.unesco.org/fr/RL/la-cure-salee-00413"]
+    },
+    {
+      "id": 83,
+      "category": "Culture & Société",
+      "difficulty": "facile",
+      "question": "Le surnom de l’équipe nationale de football du Niger est…",
+      "options": ["Les Panthères", "Les Mena", "Les Aigles", "Les Éperviers"],
+      "answerIndex": 1,
+      "explanation": "Les Mena (antilopes) représentent le Niger sur la scène footballistique.",
+      "sources": ["https://www.fenifoot.net/"]
+    },
+    {
+      "id": 84,
+      "category": "Culture & Société",
+      "difficulty": "moyen",
+      "question": "L’architecture en banco (terre crue) est emblématique…",
+      "options": ["D’Agadez", "De Zinder", "De certains quartiers de Niamey", "De toutes ces réponses"],
+      "answerIndex": 3,
+      "explanation": "Le banco est utilisé à Agadez, Zinder, Niamey et dans de nombreux villages pour ses propriétés thermiques.",
+      "sources": ["https://whc.unesco.org/en/tentativelists/565/"]
+    },
+    {
+      "id": 85,
+      "category": "Culture & Société",
+      "difficulty": "moyen",
+      "question": "Les chefferies traditionnelles (sultanats, lamidats) jouent surtout un rôle…",
+      "options": ["Strictement militaire", "Religieux et socio-coutumier, de médiation locale", "De banque de micro-crédit", "D’ONG internationales"],
+      "answerIndex": 1,
+      "explanation": "Elles assurent la médiation sociale, la gestion coutumière des terres et la légitimité traditionnelle.",
+      "sources": ["https://hal.science/hal-01756786"]
+    },
+    {
+      "id": 86,
+      "category": "Culture & Société",
+      "difficulty": "facile",
+      "question": "Une boisson traditionnelle à base de mil au Niger est…",
+      "options": ["Tchapalo", "Dolo", "Fura (ou dégué)", "Bissap uniquement"],
+      "answerIndex": 2,
+      "explanation": "La fura/degué est une préparation à base de mil et de lait fermenté populaire au Niger.",
+      "sources": ["https://www.fao.org/3/x6524f/x6524f07.htm"]
+    },
+    {
+      "id": 87,
+      "category": "Culture & Société",
+      "difficulty": "moyen",
+      "question": "Quel instrument de musique à cordes est associé aux Touaregs ?",
+      "options": ["Imzad", "Balafon", "Kora", "Ngoni"],
+      "answerIndex": 0,
+      "explanation": "L’imzad est un violon monocorde joué notamment par les musiciennes touarègues.",
+      "sources": ["https://ich.unesco.org/fr/RL/l-imzad-00858"]
+    },
+    {
+      "id": 88,
+      "category": "Culture & Société",
+      "difficulty": "moyen",
+      "question": "La teinture à l’indigo est historiquement associée aux…",
+      "options": ["Zarma", "Touaregs et Hausa", "Kanembu", "Arabes shuwa"],
+      "answerIndex": 1,
+      "explanation": "Les artisanes hausa et touarègues sont renommées pour la teinture indigo et les tissus “takieta”.",
+      "sources": ["https://www.unesco.org/fr/articles/les-femmes-et-lindigo-au-niger"]
+    },
+    {
+      "id": 89,
+      "category": "Culture & Société",
+      "difficulty": "moyen",
+      "question": "Parmi ces éléments, lequel figure au patrimoine culturel immatériel sahélien du Niger ?",
+      "options": ["Fêtes maritimes", "Pastoralisme transhumant", "Culture du café", "Pêche au harpon marin"],
+      "answerIndex": 1,
+      "explanation": "Le pastoralisme nomade est reconnu comme patrimoine immatériel dans plusieurs pays sahéliens, dont le Niger.",
+      "sources": ["https://ich.unesco.org/fr/RL/le-pastoralisme-nomade-01373"]
+    },
+    {
+      "id": 90,
+      "category": "Culture & Société",
+      "difficulty": "moyen",
+      "question": "Une danse/chant populaire hausa du Niger est…",
+      "options": ["Takai / Kalangu", "Salsa", "Flamenco", "Baladi"],
+      "answerIndex": 0,
+      "explanation": "Les performances Takai et Kalangu rythment les cérémonies hausa avec tambours parlants et mouvements codifiés.",
+      "sources": ["https://unesdoc.unesco.org/ark:/48223/pf0000366787"]
+    }
+    ,{
+      "id": 91,
+      "category": "Actualités & Géopolitique récentes",
+      "difficulty": "moyen",
+      "question": "En 2024, les États-Unis ont…",
+      "options": ["Ouvert une nouvelle base à Agadez", "Retiré leurs forces militaires du Niger", "Conclu un traité de défense avec la CEDEAO", "Déployé des forces de l’OTAN"],
+      "answerIndex": 1,
+      "explanation": "Le retrait des forces américaines s’est achevé durant l’été 2024 après un accord avec le CNSP.",
+      "sources": ["https://www.africom.mil/pressrelease/35144/us-forces-depart-niger-2024"]
+    },
+    {
+      "id": 92,
+      "category": "Actualités & Géopolitique récentes",
+      "difficulty": "moyen",
+      "question": "La CEDEAO a confirmé le caractère effectif du retrait du Niger le…",
+      "options": ["15 septembre 2024", "29 janvier 2025", "1er mai 2025", "3 août 2025"],
+      "answerIndex": 1,
+      "explanation": "Le 29 janvier 2025, la CEDEAO a entériné le départ du Niger, du Mali et du Burkina Faso.",
+      "sources": ["https://www.reuters.com/world/africa/west-africas-ecowas-says-mali-burkina-faso-niger-exit-effective-2025-01-29/"]
+    },
+    {
+      "id": 93,
+      "category": "Actualités & Géopolitique récentes",
+      "difficulty": "moyen",
+      "question": "Après 2023, le Niger a renforcé sa coopération militaire avec…",
+      "options": ["L’OTAN", "La Russie (conseillers et matériels)", "Le Japon", "L’Inde"],
+      "answerIndex": 1,
+      "explanation": "Des instructeurs russes et du matériel ont été livrés à Niamey début 2024.",
+      "sources": ["https://www.reuters.com/world/africa/russian-military-trainers-arrive-niger-2024-04-10/"]
+    },
+    {
+      "id": 94,
+      "category": "Actualités & Géopolitique récentes",
+      "difficulty": "moyen",
+      "question": "Le pipeline exportant le brut d’Agadem vers l’océan Atlantique relie le Niger au…",
+      "options": ["Port de Lomé (Togo)", "Port de Sèmè-Kpodji (Bénin)", "Port de Lagos (Nigeria)", "Port de Douala (Cameroun)"],
+      "answerIndex": 1,
+      "explanation": "Le pipeline Niger-Bénin livré fin 2023 aboutit à Sèmè-Kpodji pour l’exportation du brut.",
+      "sources": ["https://www.spglobal.com/commodityinsights/en/market-insights/latest-news/oil/110823-niger-benin-oil-pipeline-ready-to-start-exports"]
+    },
+    {
+      "id": 95,
+      "category": "Actualités & Géopolitique récentes",
+      "difficulty": "moyen",
+      "question": "En 2025, les États du Sahel (Niger, Mali, Burkina Faso) ont annoncé…",
+      "options": ["Rejoindre la CEMAC", "Se retirer de la Cour pénale internationale", "Signer un pacte avec l’OTAN", "Intégrer la SADC"],
+      "answerIndex": 1,
+      "explanation": "Les trois États ont invoqué une volonté de souveraineté judiciaire en annonçant leur retrait de la CPI en 2025.",
+      "sources": ["https://www.reuters.com/world/africa/sahel-junta-alliance-says-it-will-quit-international-criminal-court-2025-02-10/"]
+    },
+    {
+      "id": 96,
+      "category": "Actualités & Géopolitique récentes",
+      "difficulty": "moyen",
+      "question": "Les Réserves de l’Aïr et du Ténéré sont…",
+      "options": ["Non inscrites à l’UNESCO", "Inscrites en 1991 et sur la liste du patrimoine en péril depuis 1992", "Retirées de la liste en 2010", "Jamais menacées"],
+      "answerIndex": 1,
+      "explanation": "Le site est inscrit depuis 1991 mais classé en péril en raison de l’insécurité.",
+      "sources": ["https://whc.unesco.org/en/list/573"]
+    },
+    {
+      "id": 97,
+      "category": "Actualités & Géopolitique récentes",
+      "difficulty": "facile",
+      "question": "L’altitude la plus souvent retenue pour l’Idoukal-n-Taghès est d’environ…",
+      "options": ["1 750 m", "1 900 m", "2 000–2 022 m", "2 500 m"],
+      "answerIndex": 2,
+      "explanation": "Les mesures modernes estiment le sommet entre 2 000 et 2 022 mètres.",
+      "sources": ["https://www.peakbagger.com/peak.aspx?pid=10919"]
+    },
+    {
+      "id": 98,
+      "category": "Actualités & Géopolitique récentes",
+      "difficulty": "facile",
+      "question": "Le district de Niamey est…",
+      "options": ["Une région rurale", "Une entité à statut particulier équivalente à une région", "Une sous-préfecture d’Agadez", "Une commune de Dosso"],
+      "answerIndex": 1,
+      "explanation": "Niamey constitue une communauté urbaine dotée de compétences régionales.",
+      "sources": ["https://statoids.com/une.html"]
+    },
+    {
+      "id": 99,
+      "category": "Actualités & Géopolitique récentes",
+      "difficulty": "moyen",
+      "question": "Le Traité de l’Alliance des États du Sahel (2023) prévoit notamment…",
+      "options": ["Une force conjointe de défense mutuelle", "Une union douanière avec le Nigeria", "Une monnaie unique immédiate", "Un parlement supranational élu"],
+      "answerIndex": 0,
+      "explanation": "L’AES crée une alliance de défense collective et une assistance mutuelle en cas d’agression.",
+      "sources": ["https://www.defense.gouv.fr/actualites/revue-defense-nationale/aes-alliance-des-etats-du-sahel"]
+    },
+    {
+      "id": 100,
+      "category": "Actualités & Géopolitique récentes",
+      "difficulty": "facile",
+      "question": "Le Parc W du Niger fait partie d’un complexe…",
+      "options": ["Strictement national", "Transfrontalier (Niger, Bénin, Burkina Faso)", "Maroc–Algérie–Tunisie", "Nigeria–Cameroun"],
+      "answerIndex": 1,
+      "explanation": "Le parc W est géré conjointement par le Niger, le Bénin et le Burkina Faso, intégrant l’initiative W-Arly-Pendjari.",
+      "sources": ["https://whc.unesco.org/en/list/749"]
+    }
+  ]
+}
